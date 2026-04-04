@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Hogar - MoneyGest</title>
+    <link rel="stylesheet" th:href="@{/css/menuLateral.css}">
+    <link rel="stylesheet" th:href="@{/css/menuPrincipal.css}">
+</head>
+<body>
+<div class="contenedor">
+
+    <aside th:replace="~{fragments/menuLateral :: menuLateral}"></aside>
+
+    <main class="contenido">
+        <div class="barra-superior">
+            <h3>Hogar</h3>
+        </div>
+
+        <section class="usuario-info">
+            <img th:src="@{/img/usuario.png}" alt="Usuario">
+            <div>
+                <h4 th:text="'Bienvenido, ' + ${nombreUsuario}">Bienvenido, Usuario</h4>
+                <p>Último acceso: <span th:text="${#dates.format(#dates.createNow(), 'dd/MM/yyyy')}">27/08/2025</span></p>
+            </div>
+        </section>
+
+        <section class="panel-bienvenida">
+            <h3 th:text="'Bienvenido al sistema MoneyGest, ' + ${nombreUsuario} + '!'">Bienvenido al sistema MoneyGest</h3>
+            <p>Aquí podrás acceder a ventas, informes, capital, gastos y administración.</p>
+        </section>
+
+        <section class="panel-noticias">
+            <h4>Noticias MoneyGest</h4>
+            <p>MoneyGest es el sistema de gestión financiera que te permite controlar ingresos, gastos, ventas y administración de roles de manera eficiente y sencilla.</p>
+        </section>
+
+        <section class="panel-novedades">
+            <h4>Nueva versión 2.0</h4>
+            <ul>
+                <li>Se mejoran los iconos y el nuevo menú lateral.</li>
+                <li>Se creó dashboard de inicio para Hogar.</li>
+                <li>Se agregó sección de usuario y bienvenida.</li>
+                <li>Se eliminaron bloques estáticos innecesarios.</li>
+                <li>Se añadió panel de noticias y novedades.</li>
+            </ul>
+        </section>
+
+    </main>
+
+</div>
+</body>
+</html>

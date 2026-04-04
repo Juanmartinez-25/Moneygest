@@ -1,0 +1,89 @@
+:root {
+    --bg-celeste: #A1E3F9; /* Fondo del mockup */
+    --azul-primario: #3674B5;
+    --blanco-transparente: rgba(255, 255, 255, 0.7);
+}
+
+.contenido {
+    background-color: var(--bg-celeste);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.seccion-seleccion {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.instruccion {
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.form-busqueda {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Cajas redondeadas del mockup */
+.input-contenedor {
+    background-color: var(--blanco-transparente);
+    width: 100%;
+    padding: 20px 40px;
+    border-radius: 40px; /* Bordes muy redondeados */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-contenedor label {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-wrapper input {
+    border: none;
+    background: transparent;
+    font-size: 1.1rem;
+    color: #666;
+    outline: none;
+    text-transform: uppercase;
+}
+
+.icono-cal {
+    width: 30px;
+    height: 30px;
+}
+
+/* Botón Buscar */
+.btn-buscar {
+    background-color: var(--azul-primario);
+    color: white;
+    border: none;
+    padding: 12px 60px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background 0.3s;
+}
+
+.btn-buscar:hover {
+    background-color: #2a5a8a;
+}
